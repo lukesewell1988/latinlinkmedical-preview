@@ -153,6 +153,10 @@ A: Use the quote form, email the Latin Link Projects Team or send files through 
 - Reliable delivery: Teams across several time zones and a clear delivery plan agreed with you at the start of every project.
 
 ## Insights
+- Sworn translation in Brazil for clinical and regulatory documents: https://latinlinkmedical.com/insights/sworn-translation-brazil-clinical-regulatory-documents/
+  When a clinical or regulatory file for Brazil needs a tradução juramentada, who may sign it, how long the step takes, and how it differs from a UK certified or notarised translation.
+- Portuguese language requirements for ANVISA submissions: https://latinlinkmedical.com/insights/anvisa-translation-requirements/
+  What ANVISA’s own pages say about Portuguese for medicine leaflets and labels, device instructions for use, and clinical trial dossiers, and where a sworn translation is a separate step.
 - ISO 17100-aligned workflows and Certificates of Translation Accuracy: what clinical buyers should ask for: https://latinlinkmedical.com/insights/iso-17100-aligned-translation-certificates-of-accuracy/
   Sponsors, CROs and sites are often asked to show that a translated document is accurate. An ISO 17100-aligned workflow and a signed Certificate of Translation Accuracy answer that question together, but only if you know what each one covers.
 - Managing multi-country ICF and protocol updates without version drift: https://latinlinkmedical.com/insights/multi-country-icf-protocol-amendment-translation/
@@ -196,3 +200,13 @@ Quotes are free and carry no obligation.
 - https://latinlinkmedical.com/spanish-medical-translation/
 
 Contact remains projects@latinlink.com. The workflow is aligned with ISO 17100. No rates are published.
+- https://latinlinkmedical.com/scientific-translation/
+- https://latinlinkmedical.com/contact/
+- https://latinlinkmedical.com/about/
+- https://latinlinkmedical.com/insights/colombia-s-growing-pharmaceutical-market/
+- Scientific translator, Spanish: https://latinlinkmedical.com/spanish-scientific-translation/
+  Native Spanish scientific translators for Spain and Latin America, independent review, decimal separator and nomenclature handled by convention.
+- Scientific paper translation: https://latinlinkmedical.com/scientific-paper-translation/
+  Journal manuscripts, abstracts, reviewer responses, supplementary files and theses, translated in full and independently reviewed. No promise of journal acceptance.
+- Medical Latin translator: https://latinlinkmedical.com/insights/medical-latin-terminology-translation/
+  How Latin anatomical terms (Terminologia Anatomica), Latin INNs, error-prone prescription abbreviations and species names are handled in medical translation.

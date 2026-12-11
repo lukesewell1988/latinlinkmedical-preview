@@ -1,0 +1,1 @@
+NOINDEX PREVIEW of the Latin Link regulated life sciences repositioning (draft for Luke Sewell's approval). Built from lukesewell1988/latinlinkmedical-site main (commit 0e7f151) plus the proposed changes in /workspace/latinlink-content/repositioning/. Not the live site. Forms are disabled (mailto fallback only). Do not copy the CNAME or index this site.
