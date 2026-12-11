@@ -1,0 +1,36 @@
+Client marks on the homepage. Shown in greyscale. Luke confirmed on 11 Dec 2026 that these six are clients and that the logos may be shown. No testimonials. Quintiles, Eye for Pharma and Innéov are not used. The BMJ is not on this strip.
+
+gsk.png
+  GSK wordmark, flattened from the official 2022 logo.
+  Source file: https://en.wikipedia.org/wiki/File:GSK_logo_2022.svg
+  Wikipedia source note: GSK Brand Hub, in use from 9 June 2022.
+  The published SVG embeds raster letterforms behind clip paths (about 1.5 MB). The file here is a small PNG of that rendered wordmark, not a redraw.
+  Wikipedia marks the file public domain in the United States as a text logo, and says not to copy it to Wikimedia Commons because of the UK threshold of originality. It is shown here because Latin Link confirmed permission to display the client mark.
+
+pfizer.svg
+  https://commons.wikimedia.org/wiki/File:Pfizer_(2021).svg
+  Public domain (text logo). Credit: Pfizer, from https://www.pfizer.com/our-visual-identity
+  Trademark remains Pfizer's.
+
+alcon.svg
+  https://commons.wikimedia.org/wiki/File:Alcon_Logo_2019.svg
+  Public domain (text logo). Credit: Alcon AG, from https://www.de.alcon.com/de
+  Trademark remains Alcon's.
+
+fresenius-kabi.svg
+  https://commons.wikimedia.org/wiki/File:Fresenius_Kabi_Logo.svg
+  Public domain (text logo). Credit: Fresenius Kabi press PDF
+  http://www.fresenius-kabi.com/files/News__HESylation_Bayer_Extension_2010_01_12_12POLEOP.pdf
+  Trademark remains Fresenius Kabi's.
+
+ipsen.svg
+  https://commons.wikimedia.org/wiki/File:Ipsen_logo.svg
+  Public domain (text logo). Credit: Ipsen, http://www.ipsen.com/
+  Trademark remains Ipsen's.
+
+icon.svg
+  Official file from ICON's site: https://www.iconplc.com/themes/custom/iconplc/logo.svg
+  Also published at https://en.wikipedia.org/wiki/File:ICONplc.svg
+  Shown because Latin Link confirmed permission to display the client mark. Trademark remains ICON's.
+
+Memberships, named in text, not as logo files: American Translators Association (ATA), European Language Industry Association (ELIA), Institute of Translation and Interpreting (ITI).
