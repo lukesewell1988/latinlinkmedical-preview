@@ -1,1 +1,3 @@
 NOINDEX PREVIEW of the Latin Link regulated life sciences repositioning (draft for Luke Sewell's approval). Built from lukesewell1988/latinlinkmedical-site main (commit 0e7f151) plus the proposed changes in /workspace/latinlink-content/repositioning/. Not the live site. Forms are disabled (mailto fallback only). Do not copy the CNAME or index this site.
+
+11 Dec 2026: Option 2 "Deep Teal Field" visual system applied site-wide (assets/teal.css layered over site.css; homepage hero rebuilt in the Option 2 layout with the linked-rings graphic). Sharp-image assets and HTML changes from live main 6b2ef02 (AVIF/WebP hero sets, gsk-640.png, site.css v=20261211g) merged in. Copy unchanged.
